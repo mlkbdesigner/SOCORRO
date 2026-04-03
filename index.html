@@ -1,0 +1,303 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Malu Klein | Brutalist Zine</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Anton&amp;family=Big+Shoulders+Display:wght@900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#0a0a0a",
+                    "surface-container": "#1a1a1a",
+                    "primary": "#ff009d",
+                    "inverse-on-surface": "#31332c",
+                    "error": "#ffb4ab",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#93000a",
+                    "secondary-container": "#2a2a2a",
+                    "surface-container-lowest": "#050505",
+                    "surface-bright": "#1a1a1a",
+                    "outline-variant": "#4a4a4a",
+                    "secondary": "#e0e0e0",
+                    "primary-fixed-dim": "#ff009d",
+                    "on-secondary": "#1a1a1a",
+                    "secondary-fixed-dim": "#c0c0c0",
+                    "primary-container": "#4d002f",
+                    "on-primary-fixed-variant": "#ff009d",
+                    "on-secondary-container": "#e0e0e0",
+                    "surface-container-highest": "#333333",
+                    "on-surface": "#f5f5f5",
+                    "primary-dim": "#cc007e",
+                    "surface": "#0a0a0a",
+                    "outline": "#8a8a8a",
+                    "surface-dim": "#121212",
+                    "on-secondary-fixed": "#1a1a1a",
+                    "surface-container-high": "#252525",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#ff009d",
+                    "tertiary": "#ff009d",
+                    "surface-tint": "#ff009d",
+                    "on-primary-container": "#ffd8ec",
+                    "surface-container-low": "#121212",
+                    "on-background": "#f5f5f5",
+                    "inverse-surface": "#f5f5f5",
+                    "on-error-container": "#ffdad6",
+                    "secondary-dim": "#a0a0a0",
+                    "on-primary-fixed": "#000000",
+                    "on-error": "#690005",
+                    "on-surface-variant": "#c0c0c0",
+                    "surface-variant": "#2a2a2a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0rem",
+                    "lg": "0rem",
+                    "xl": "0rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Big Shoulders Display", "sans-serif"],
+                    "body": ["Space Mono", "monospace"],
+                    "label": ["Space Mono", "monospace"]
+            }
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.25rem;
+        }
+        .brutalist-border { border: 2px solid theme('colors.on-surface'); }
+        .text-hero-giant { 
+            font-size: clamp(8rem, 28vw, 30rem); 
+            line-height: 0.75; 
+            letter-spacing: -0.04em;
+            text-transform: uppercase;
+        }
+        .text-maximalist {
+            font-size: clamp(4rem, 15vw, 12rem);
+            line-height: 0.85;
+            text-transform: uppercase;
+        }
+        .break-grid {
+            margin-left: -2rem;
+            margin-right: -2rem;
+        }
+        @media (min-width: 768px) {
+            .break-grid {
+                margin-left: -4rem;
+                margin-right: -4rem;
+            }
+        }
+        ::selection { background: #ff009d; color: white; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<nav class="fixed top-0 left-0 w-full z-[100] flex items-center justify-between bg-background border-b-2 border-on-surface px-6 py-4">
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-1.5 px-4 py-2 bg-primary text-white font-bold border-2 border-on-surface hover:translate-x-1 hover:translate-y-1 transition-transform" href="#" style="">
+<span class="material-symbols-outlined !text-[18px] leading-none" style="">light_mode</span>
+<span class="text-sm" style="">HEY</span>
+</a>
+</div>
+<div class="flex items-center gap-0">
+<a class="px-6 py-2 text-sm font-bold border-l-2 border-on-surface hover:bg-primary hover:text-white transition-colors" href="#" style="">WORK</a>
+<a class="px-6 py-2 text-sm font-bold border-l-2 border-on-surface hover:bg-primary hover:text-white transition-colors" href="#" style="">STORY</a>
+<a class="px-6 py-2 text-sm font-bold border-l-2 border-on-surface hover:bg-primary hover:text-white transition-colors" href="#" style="">CHAT</a>
+</div>
+</nav>
+<main class="pt-24 px-6 md:px-12">
+<section class="min-h-screen flex flex-col justify-between py-12 relative">
+<div class="z-20">
+<h1 class="font-headline text-hero-giant break-words mix-blend-difference mb-[-2rem] md:mb-[-4rem]" style="">
+                MALU<br>KLEIN
+            </h1>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end relative z-10">
+<div class="md:col-span-7">
+<p class="text-xl md:text-3xl font-bold leading-tight bg-on-surface text-background p-6 brutalist-border" style="">
+                    Howdy! Meet your trusted design partner for building <span class="text-primary italic" style="">expressive digital experiences</span> and high-impact SaaS products.
+                </p>
+</div>
+<div class="md:col-span-5 relative">
+<div class="w-full aspect-[3/4] brutalist-border overflow-hidden rotate-2 hover:rotate-0 transition-transform duration-500">
+<img alt="Editorial portrait" class="w-full h-full object-cover grayscale contrast-125" src="https://i.pinimg.com/1200x/70/81/b9/7081b999e31f66cfecceacb51cdb1f11.jpg" style="">
+</div>
+</div>
+</div>
+</section>
+<section class="mt-32 grid grid-cols-1 md:grid-cols-4 gap-0 border-2 border-on-surface">
+<div class="p-8 border-b-2 md:border-b-0 md:border-r-2 border-on-surface group hover:bg-primary transition-colors">
+<span class="text-xs uppercase font-bold text-primary group-hover:text-white block mb-4" style="">[01] EXPERIENCE</span>
+<span class="text-5xl font-headline uppercase leading-none" style="">08+ Years</span>
+</div>
+<div class="p-8 border-b-2 md:border-b-0 md:border-r-2 border-on-surface group hover:bg-primary transition-colors">
+<span class="text-xs uppercase font-bold text-primary group-hover:text-white block mb-4" style="">[02] GLOBAL CLIENTS</span>
+<span class="text-5xl font-headline uppercase leading-none" style="">42 Total</span>
+</div>
+<div class="p-8 border-b-2 md:border-b-0 md:border-r-2 border-on-surface group hover:bg-primary transition-colors">
+<span class="text-xs uppercase font-bold text-primary group-hover:text-white block mb-4" style="">[03] PRODUCTS LAUNCHED</span>
+<span class="text-5xl font-headline uppercase leading-none" style="">15 SERIES A+</span>
+</div>
+<div class="p-8 group hover:bg-primary transition-colors">
+<span class="text-xs uppercase font-bold text-primary group-hover:text-white block mb-4" style="">[04] DESIGN AWARDS</span>
+<span class="text-5xl font-headline uppercase leading-none" style="">04 AWWWARDS</span>
+</div>
+</section>
+<section class="mt-48">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 border-b-4 border-on-surface pb-4">
+<h2 class="font-headline text-maximalist italic" style="">SELECTED WORKS</h2>
+<p class="text-sm max-w-[250px] uppercase font-bold leading-tight" style="">A curation of projects defining the intersection of beauty and utility.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+<div class="md:col-span-9 bg-surface-container p-4 brutalist-border group relative">
+<div class="overflow-hidden aspect-video relative brutalist-border">
+<img alt="SaaS Platform Design" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXzECtVBO-K206QmL5siI5lrmW2y8gsGNsolhau-b612oSysx9Rav_2kXJuD-zMOkPvx_K6MvXBWXr51iqyIqXyQRIohZxaAJB6P89dOaPRFTrJet2o8y256wtQ0H73IevLdTzqYm2X0gseu4oMTwfXopq3lvrPb69EZKCMhmhi3elwLrUgvBvzY5SwfPTNhQ9WKiemlBZzrRbwOD0zHJ9s69hoojUroGv2lsFmM40fVAz-84G-TtHYwSeILxOFJYkp2lu99Xcly0e" style="">
+</div>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<h3 class="font-headline text-6xl uppercase leading-none" style="">Lumina Analytics</h3>
+<p class="mt-2 text-primary font-bold" style="">SaaS, FinTech, 2023</p>
+</div>
+<span class="material-symbols-outlined text-4xl" style="">arrow_right_alt</span>
+</div>
+</div>
+<div class="md:col-span-3 bg-primary p-4 brutalist-border md:rotate-2 hover:rotate-0 transition-transform">
+<div class="aspect-[3/4] brutalist-border overflow-hidden bg-black">
+<img alt="Luxury Branding" class="w-full h-full object-cover grayscale contrast-150" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA06XNnRuOnFvHzhk_-Y9gDkPXjB8_NEi8-CfBSrN_XG4SA2wLz77XKUBvZQmVoS9ngW5l5U-GhT718M9msh01MPTlABSLUTGSHosILLxrJgUHd1QCd0XW1tnRUbjQxKmEXBtCCPQ20qoRX5TKRFJcI5K2BleVmMTqcL9RVM174N3lZQOYkr0ggSsl4qDTfTem0ItbTBE8Mhqmi8byoLe2QU16RvYI_SeaY51105kcfdOpjm5qpRhT4dZo39CQdRADLp3oo3Ma_ZNwv" style="">
+</div>
+<h3 class="font-headline text-4xl uppercase mt-4 text-white" style="">Aeon Watches</h3>
+<p class="text-white/80 text-sm font-bold mt-1" style="">Branding, 2024</p>
+</div>
+<div class="md:col-span-5 mt-12">
+<div class="brutalist-border overflow-hidden aspect-square -rotate-2 hover:rotate-0 transition-transform">
+<img alt="Mobile App Design" class="w-full h-full object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD05Zo5C8OJQmxy1YAG63Y3pKkZIzO3if0lHRBIE7He22264cO9cUHE4QpNJkcD9znn2RS8Fckr8eC2U91I7I1OfxF42AxAEwI387WC4FMPwlDhQDpJIvPeBv5J16niv78o4Xk5SS28mRg4GRSbOHkgbxaCekVIOtXISS_c9MJVncwIvm5p-Tle0Uk5dLWC6QBNyK5bhnM2KesDDhIlNrM5YO8ARYlccIPJRGTj2XXGngb0wiruUwDyIIM9dIyJOvZ1k3pPa3KGNbQR" style="">
+</div>
+<div class="mt-4 p-4 bg-on-surface text-background">
+<h3 class="font-headline text-5xl uppercase leading-none" style="">Solace App</h3>
+<p class="font-bold text-sm uppercase" style="">Mobile, Health, 2023</p>
+</div>
+</div>
+<div class="md:col-span-7 mt-12">
+<div class="brutalist-border overflow-hidden aspect-video group">
+<img alt="Architecture Firm Identity" class="w-full h-full object-cover scale-110 group-hover:scale-100 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoBrUasB7DLPk3iE_tQBIHBPljcuJQ72CgnsYN7g67hL5IayOUceQNlV5YZMa3cbQkQtCOeV4vU-_qUdcDsmv5lhwRchGVxq45PSiaP8nO-pPb9jvPmnyk6y53VUCt7AUznXAfqHliim-08YDezixk5xJdesi6ZBbPGA3K0aUUWgcsqC9vZ62dW8bKjIphrajcddtoMfhjmsEANQ75GmvYsXx8WCaAjctpwchCuAQFRMUN-5OsE44JgPPtTToUQWvQSd9VuIAYu4_R" style="">
+</div>
+<div class="mt-4 border-l-8 border-primary pl-6">
+<h3 class="font-headline text-7xl uppercase leading-none" style="">MØDE Studios</h3>
+<p class="font-bold text-primary text-xl" style="">Web Design, 2022</p>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-48 bg-primary text-white p-8 md:p-24 break-grid">
+<span class="text-xs font-bold uppercase tracking-widest block mb-12 border-b-2 border-white pb-4" style="">WHAT I BRING TO THE TABLE</span>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col">
+<span class="font-headline text-8xl leading-none mb-4" style="">01.</span>
+<h3 class="font-headline text-5xl uppercase mb-6" style="">UX &amp; UI Strategy</h3>
+<p class="text-lg leading-snug" style="">Crafting seamless flows and pixel-perfect interfaces that prioritize the human experience. From research to interactive prototypes.</p>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-8xl leading-none mb-4" style="">02.</span>
+<h3 class="font-headline text-5xl uppercase mb-6" style="">Branding &amp; Identity</h3>
+<p class="text-lg leading-snug" style="">Developing cohesive visual systems that tell a story. Beyond logos: we build a complete brand language and voice.</p>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-8xl leading-none mb-4" style="">03.</span>
+<h3 class="font-headline text-5xl uppercase mb-6" style="">SaaS Product Design</h3>
+<p class="text-lg leading-snug" style="">Solving complex enterprise problems with simplicity. I specialize in dashboard systems, data viz, and scalable component libraries.</p>
+</div>
+</div>
+</section>
+<section class="mt-48 overflow-hidden">
+<h2 class="font-headline text-maximalist mb-24 text-right" style="">THE PROCESS</h2>
+<div class="space-y-0 border-t-2 border-on-surface">
+<div class="grid grid-cols-1 md:grid-cols-12 border-b-2 border-on-surface hover:bg-surface-container transition-colors p-8 items-center gap-8">
+<div class="md:col-span-1 font-headline text-6xl text-primary italic" style="">1</div>
+<div class="md:col-span-4"><h4 class="font-headline text-5xl uppercase" style="">Discovery &amp; Intent</h4></div>
+<div class="md:col-span-7"><p class="text-lg" style="">We begin by uncovering the core 'Why'. This stage involves deep dives into market positioning, user psychology, and business objectives.</p></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 border-b-2 border-on-surface hover:bg-surface-container transition-colors p-8 items-center gap-8">
+<div class="md:col-span-1 font-headline text-6xl text-primary italic" style="">2</div>
+<div class="md:col-span-4"><h4 class="font-headline text-5xl uppercase" style="">Form &amp; Narrative</h4></div>
+<div class="md:col-span-7"><p class="text-lg" style="">Translating strategy into visual concepts. Here we explore typography, motion, and layout to find the unique signature of the product.</p></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 border-b-2 border-on-surface hover:bg-surface-container transition-colors p-8 items-center gap-8">
+<div class="md:col-span-1 font-headline text-6xl text-primary italic" style="">3</div>
+<div class="md:col-span-4"><h4 class="font-headline text-5xl uppercase" style="">Refinement &amp; Build</h4></div>
+<div class="md:col-span-7"><p class="text-lg" style="">Precision-tuning every interaction. We hand over production-ready files and detailed documentation to ensure seamless implementation.</p></div>
+</div>
+</div>
+</section>
+<section class="mt-48 relative min-h-[819px] flex items-center justify-center">
+<div class="absolute inset-0 z-0 pointer-events-none opacity-40">
+<div class="absolute top-10 left-10 w-64 brutalist-border -rotate-6"><img alt="" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9pT5W4q7zQ2X9Rz8e_y8sF0xN0L0K1J2I3H4G5F6E7D8C9B0A_1" class="" style=""></div>
+<div class="absolute bottom-10 right-10 w-96 brutalist-border rotate-12"><img alt="" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXzECtVBO-K206QmL5siI5lrmW2y8gsGNsolhau-b612oSysx9Rav_2kXJuD-zMOkPvx_K6MvXBWXr51iqyIqXyQRIohZxaAJB6P89dOaPRFTrJet2o8y256wtQ0H73IevLdTzqYm2X0gseu4oMTwfXopq3lvrPb69EZKCMhmhi3elwLrUgvBvzY5SwfPTNhQ9WKiemlBZzrRbwOD0zHJ9s69hoojUroGv2lsFmM40fVAz-84G-TtHYwSeILxOFJYkp2lu99Xcly0e" class="" style=""></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<span class="font-bold text-primary block mb-8 text-xl" style="">[05] VISION INTO REALITY</span>
+<h2 class="font-headline text-maximalist italic mb-12" style="">
+                READY TO TURN YOUR VISION INTO <span class="bg-primary text-white px-4 not-italic" style="">IMPACTFUL</span> DESIGN?
+            </h2>
+<div class="max-w-xl mx-auto space-y-12">
+<p class="text-2xl font-bold leading-tight" style="">
+                    Let's collaborate to build something that doesn't just look beautiful, but performs at the highest level.
+                </p>
+<a class="inline-block bg-on-surface text-background px-12 py-6 text-2xl font-bold uppercase hover:bg-primary hover:text-white transition-all transform hover:-translate-y-2 hover:-rotate-2" href="#" style="">
+                    Start a Project →
+                </a>
+</div>
+</div>
+</section>
+<section class="mt-48 py-32 border-t-8 border-on-surface">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+<div>
+<h2 class="font-headline text-maximalist leading-none mb-12" style="">LET'S CREATE SOMETHING <span class="text-primary" style="">ICONIC</span>.</h2>
+<p class="text-2xl font-bold mb-12" style="">Currently taking on selected projects for Q3 2024. Reach out and let's start the conversation.</p>
+<a class="inline-block border-4 border-on-surface p-8 text-3xl font-bold uppercase hover:bg-primary hover:border-primary hover:text-white transition-all" href="mailto:hello@maluklein.com" style="">
+                    hello@maluklein.com
+                </a>
+</div>
+<div class="bg-surface-container brutalist-border p-8 md:p-12 space-y-8 shadow-[12px_12px_0px_0px_rgba(255,0,157,1)]">
+<div class="space-y-4">
+<label class="text-sm font-bold uppercase text-primary" style="">Name</label>
+<input class="w-full bg-background border-4 border-on-surface focus:border-primary focus:ring-0 p-4 text-xl font-bold" placeholder="YOUR NAME" type="text">
+</div>
+<div class="space-y-4">
+<label class="text-sm font-bold uppercase text-primary" style="">Project Type</label>
+<select class="w-full bg-background border-4 border-on-surface focus:border-primary focus:ring-0 p-4 text-xl font-bold uppercase">
+<option>SaaS Design</option>
+<option>Brand Identity</option>
+<option>Web Experience</option>
+<option>Other</option>
+</select>
+</div>
+<div class="space-y-4">
+<label class="text-sm font-bold uppercase text-primary" style="">Message</label>
+<textarea class="w-full bg-background border-4 border-on-surface focus:border-primary focus:ring-0 p-4 text-xl font-bold" placeholder="HOW CAN I HELP YOU?" rows="4"></textarea>
+</div>
+<button class="w-full bg-on-surface text-background py-8 text-2xl font-headline uppercase tracking-widest hover:bg-primary hover:text-white transition-colors" style="">Send Inquiry</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-on-surface text-background mt-48 py-24 px-6 md:px-12 flex flex-col md:flex-row justify-between items-start gap-12">
+<div>
+<div class="font-headline text-7xl uppercase mb-4 leading-none" style="">Malu Klein</div>
+<p class="font-bold text-sm uppercase" style="">© 2024 Malu Klein. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 md:gap-16">
+<a class="text-4xl font-headline uppercase hover:text-primary transition-colors" href="#" style="">Instagram</a>
+<a class="text-4xl font-headline uppercase hover:text-primary transition-colors" href="#" style="">LinkedIn</a>
+<a class="text-4xl font-headline uppercase hover:text-primary transition-colors" href="#" style="">Email</a>
+</div>
+</footer>
+
+</body></html>
